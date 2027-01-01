@@ -29,9 +29,9 @@
   },
   "overrides": {
     "cross-spawn": "^7.1.2",
-    "glob": "^14.0.6",
-    "minimatch": "^11.0.10",
-    "deepmerge": "npm:@stackline/deepmerge@^1.1.0"
+    "deepmerge": "npm:@stackline/deepmerge@^1.1.0",
+    "glob": "^15.0.14",
+    "minimatch@^10": "^11.0.1"
   },
   "dependencies": {
     "@getbrevo/brevo": "6.5.0",
